@@ -1,0 +1,6 @@
+{
+  "name": "Velvety Skin Chicori",
+  "description": "An elegant, interactive e-commerce showcase of the Velvety Chicori organic skincare product line, featuring real-time checkout simulation, dynamic size/subscription options, and responsive drawer state engines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
