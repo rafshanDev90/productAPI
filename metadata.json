@@ -1,6 +1,6 @@
 {
-  "name": "Velvety Skin Chicori",
-  "description": "An elegant, interactive e-commerce showcase of the Velvety Chicori organic skincare product line, featuring real-time checkout simulation, dynamic size/subscription options, and responsive drawer state engines.",
+  "name": "Phlox Premium Gadgets",
+  "description": "An elegant, highly premium e-commerce tech showcase mimicking Phlox Electronics. It features real-time search filtering, dynamic bento-style category navigation, slide-in cart drawers, wishlist systems, and dual-view detailed product pages.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

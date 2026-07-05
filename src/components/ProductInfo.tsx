@@ -36,13 +36,13 @@ export const ProductInfo: React.FC<ProductInfoProps> = ({
           <Icons.Star
             key={i}
             size={12}
-            className="text-[#9ea899] fill-[#9ea899]"
+            className="text-[#fec62d] fill-[#fec62d]"
           />
         );
       } else if (i === fullStars + 1 && hasHalfStar) {
         stars.push(
-          <div key={i} className="relative inline-block text-[#c4ccd4]">
-            <Icons.Star size={12} className="text-[#9ea899] fill-[#9ea899]" />
+          <div key={i} className="relative inline-block">
+            <Icons.Star size={12} className="text-[#fec62d] fill-[#fec62d]" />
             <div className="absolute top-0 left-1/2 right-0 bottom-0 bg-[#fdfdfc] overflow-hidden" />
           </div>
         );
@@ -238,41 +238,41 @@ export const ProductInfo: React.FC<ProductInfoProps> = ({
             onClick={() => setActiveTab("use")}
             className={`flex-1 pb-3 text-center transition-all border-b-2 ${
               activeTab === "use"
-                ? "border-[#4f594a] text-[#1e231e]"
-                : "border-transparent hover:text-[#4f594a]"
+                ? "border-[#f42c37] text-[#1e231e]"
+                : "border-transparent hover:text-[#f42c37]"
             }`}
           >
-            How to use
+            Features
           </button>
           <button
             onClick={() => setActiveTab("benefit")}
             className={`flex-1 pb-3 text-center transition-all border-b-2 ${
               activeTab === "benefit"
-                ? "border-[#4f594a] text-[#1e231e]"
-                : "border-transparent hover:text-[#4f594a]"
+                ? "border-[#f42c37] text-[#1e231e]"
+                : "border-transparent hover:text-[#f42c37]"
             }`}
           >
-            Benefit
+            Overview
           </button>
           <button
             onClick={() => setActiveTab("ingredients")}
             className={`flex-1 pb-3 text-center transition-all border-b-2 ${
               activeTab === "ingredients"
-                ? "border-[#4f594a] text-[#1e231e]"
-                : "border-transparent hover:text-[#4f594a]"
+                ? "border-[#f42c37] text-[#1e231e]"
+                : "border-transparent hover:text-[#f42c37]"
             }`}
           >
-            Ingredients
+            What's Inside
           </button>
           <button
             onClick={() => setActiveTab("policy")}
             className={`flex-1 pb-3 text-center transition-all border-b-2 ${
               activeTab === "policy"
-                ? "border-[#4f594a] text-[#1e231e]"
-                : "border-transparent hover:text-[#4f594a]"
+                ? "border-[#f42c37] text-[#1e231e]"
+                : "border-transparent hover:text-[#f42c37]"
             }`}
           >
-            Return Policy
+            Warranty
           </button>
         </div>
 
@@ -295,19 +295,19 @@ export const ProductInfo: React.FC<ProductInfoProps> = ({
               {activeTab === "benefit" && (
                 <div className="space-y-3">
                   <p className="font-semibold text-[#1e231e]">{product.benefits}</p>
-                  <p>Our research focuses on providing safe barrier matrices that protect epidermal cellular bonds from reactive free radicals caused by standard micro-dust exposure.</p>
+                  <p>Designed with pristine ergonomics, low-latency microchips, and eco-friendly recyclable polymers to maximize product lifespan and user comfort.</p>
                 </div>
               )}
               {activeTab === "ingredients" && (
                 <div className="space-y-3">
                   <p className="font-semibold text-[#1e231e]">{product.ingredients}</p>
-                  <p className="text-[10px] uppercase tracking-wider text-[#8c9486] font-bold">100% Vegan & cruelty free</p>
+                  <p className="text-[10px] uppercase tracking-wider text-[#8c9486] font-bold">100% Certified Original Phlox Gear</p>
                 </div>
               )}
               {activeTab === "policy" && (
                 <div className="space-y-3">
                   <p className="font-semibold text-[#1e231e]">{product.returnPolicy}</p>
-                  <p>Products returned outside of the 30-day window are only eligible for store credit at our discretion. If you experience skin irritation or allergic reactions, please reach out directly to our help desk team immediately.</p>
+                  <p>This premium device is fully covered by our 1-year product warranty. For any returns, please preserve the original packaging components and serial number labels.</p>
                 </div>
               )}
             </motion.div>
